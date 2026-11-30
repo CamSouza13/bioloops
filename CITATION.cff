@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "bioloops: balances for algae, compost, digesters, and insect bioconversion"
+abstract: "Gas exchange and chemostat balances for algae, compost mixture calculations, Buswell digestion stoichiometry, and insect bioconversion budgets."
+type: software
+version: 0.1.0
+date-released: 2026-11-29
+license: MIT
+authors:
+  - family-names: Souza
+    given-names: Cameron
+    orcid: "https://orcid.org/0009-0006-0296-3697"
+    affiliation: "Oregon State University"

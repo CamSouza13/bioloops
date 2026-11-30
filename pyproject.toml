@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bioloops"
+version = "0.1.0"
+description = "Balances for algae cultures, compost mixes, anaerobic digesters, and insect bioconversion"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Cameron Souza" }]
+keywords = ["algae", "compost", "anaerobic digestion", "black soldier fly", "mass balance"]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "closedloop @ git+https://github.com/CamSouza13/closedloop"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bioloops"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
